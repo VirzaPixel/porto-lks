@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css">
+    <title>Virza</title>
+</head>
+<body class="bg-[#06021a] font-[Poppins]">
+    <nav class="bg-[#21212e] py-3 md:flex md:items-center md:justify-between">
+        <div class="flex items-center justify-between mx-10 my-2">
+            <span class="-mx-[1px] text-2xl cursor-pointer text-[#793fff] px-[10px]"><b>Virza.</b></span>
+            <span class="text-3xl cursor-pointer text-[#793fff] md:hidden block"><ion-icon name="menu-outline" onclick="Menu(this)"></ion-icon></span>
+        </div>
+        <ul class="md:flex md:items-center md:z-auto md:static bg-[#21212e] absolute w-full left-0 md:w-auto md:py-0 py-4 md:pl-0 pl-7 md:opacity-100 opacity-0 top-[-400px] transition-all ease-in duration-500"> <li class="mx-4 my-4 md:my-0">
+            <li class="mx-4 my-4 md:my-0">
+                <button class="bg-[#793fff] shadow-lg shadow-[#793fff]/30 text-white h-8 w-32 rounded-[5px]">👋 hii</button>
+            </li>
+        </ul>
+    </nav>
+    <section>
+        <div class="px-6 py-12 bg-[#21212e] text-white text-center">
+            <!-- Foto Profil Bulat -->
+            <div class="flex justify-center mb-6">
+              <img src="sho.jpg" alt="Foto Profil"
+                   class="w-40 h-40 sm:w-48 sm:h-48 rounded-full object-cover shadow-lg select-none">
+            </div>
+          
+            <!-- Teks Perkenalan -->
+            <h1 class="text-3xl sm:text-4xl font-light mb-2">
+              👋 Hi, I'm <span class="text-[#793fff] font-bold">Virza</span>
+            </h1>
+          
+            <!-- Deskripsi -->
+            <p class="text-lg sm:text-xl font-light leading-relaxed max-w-2xl mx-auto">
+              Well I am a Web Developer working to<br>
+              make internet a place with modern sites.<br>
+              <span class="font-semibold">Know more about me below. ⬇️</span>
+            </p>
+          </div>          
+    </section>
+    <section>
+        <p class="my-[50px] text-center text-3xl text-white font-extrabold">Here's More <span class="text-[#793fff]">About Me</span></p>
+        <img src="sahroni.jpg" class="select-none invisible h-[0px] w-[0px] md:visible md:h-[350px] md:w-[350px] md:mx-[20px] sm:visible sm:h-[200px] sm:w-[200px] sm:mx-[40px] lg:visible lg:h-[400px] lg:w-[400px] lg:mx-[100px] xl:visible xl:h-[400px] xl:w-[400px] xl:mx-[150px] 2xl:visible 2xl:h-[500px] 2xl:w-[500px] 2xl:mx-[200px]">
+        <div class="bg-[#21212e] shadow-lg flex mx-[28px] mb-8 rounded-[10px] h-[480px] w-[350px] sm:mx-[260px] md:mx-[400px] md:w-[350px] md:-mt-[350px] sm:-mt-[210px] lg:mx-[500px] lg:w-[500px] lg:-mt-[400px] xl:mx-[600px] xl:w-[580px] xl:-mt-[400px] 2xl:mx-[700px] 2xl:w-[600px] 2xl:-mt-[500px]">
+            <div class="bg-red-600 mx-[20px] mt-6 mb-8 rounded-full h-[15px] w-[15px]"></div>
+            <div class="bg-green-600 -mx-[10px] mt-6 mb-8 rounded-full h-[15px] w-[15px]"></div>
+            <div class="bg-blue-600 mx-[20px] mt-6 mb-8 rounded-full h-[15px] w-[15px]"></div>
+            <span class="my-[80px] -mx-[70px] text-pink-500 text-1xl">const aboutMe = () => {<br>
+                <span class="mx-[30px] text-blue-500 text-1xl">const details = {
+                <br> <span class="mx-[50px] text-white text-1xl"><span class="text-yellow-500">name:</span> "Virza";</span>
+                <br> <span class="mx-[50px] text-white text-1xl"><span class="text-yellow-500">age:</span> 17;</span>
+                <br> <span class="mx-[50px] text-white text-1xl"><span class="text-yellow-500">profession:</span> "Fullstack Developer"</span>
+                <br> <span class="mx-[50px] text-white text-1xl"><span class="text-pink-500">TechnologiesKnown</span> = {</span>
+                <br> <span class="mx-[70px] text-white text-1xl"><span class="text-yellow-500">HTML:</span> "✅";</span>
+                <br> <span class="mx-[70px] text-white text-1xl"><span class="text-yellow-500">CSS:</span> "✅";</span>
+                <br> <span class="mx-[70px] text-white text-1xl"><span class="text-yellow-500">JavaScript:</span> "✅";</span>
+                <br> <span class="mx-[70px] text-white text-1xl"><span class="text-yellow-500">PHP</span> "✅";</span>
+                <br> <span class="mx-[70px] text-white text-1xl"><span class="text-yellow-500">Python:</span> "✅";</span>
+                <br> <span class="mx-[70px] text-pink-500 text-1xl">}</span>
+                <br> <span class="mx-[30px]  text-blue-500 text-1xl">}</span>
+                </span><br>
+            }</span>
+        </div>
+    </section>
+    <section>
+        <div class="bg-[#21212e] h-[1400px] mb-[40px] w-auto md:h-[760px] lg:h-[540px]">
+            <p class=" mt-[50px] pt-[30px] text-center text-3xl text-[#793fff] font-extrabold md:mb-[40px]">🚀 LOVE <span class="text-white">Person</span></p>
+            <div class="xl:ml-[120px] 2xl:ml-[180px]">
+                <img src="bahlil.jpg" class="select-none h-[180px] w-[320px] mx-[45px] mt-[30px] rounded-[10px] sm:ml-[170px] md:ml-[60px] lg:ml-[35px] xl:ml-[65px]">
+                <div class="group">
+                    <div class="absolute bg-[#793fff] cursor-pointer bg-opacity-0 h-[150px] w-[280px] mx-[65px] -mt-[165px] group-hover:bg-opacity-10 group-hover:blur-xl duration-100 sm:ml-[190px] md:ml-[75px] xl:ml-[85px]"></div>
+                    <!-- <p class="absolute text-[#06021a] opacity-0 text-[20px] font-extrabold ml-[100px] -mt-[100px] group-hover:opacity-100 duration-150 sm:ml-[220px] md:ml-[120px] lg:ml-[100px] xl:ml-[120px]">Password Generator</p> -->
+                </div>
+            </div>
+            <div class="xl:ml-[120px] 2xl:ml-[180px]">
+                <img src="bahlil.jpg" class="absoluteselect-none h-[180px] w-[320px] mx-[45px] mt-[30px] rounded-[10px] sm:ml-[170px] md:ml-[400px] md:-mt-[180px] lg:ml-[380px] xl:ml-[410px]">
+                <div class="group">
+                    <div class="absolute bg-[#793fff] cursor-pointer bg-opacity-0 h-[150px] w-[280px] mx-[65px] -mt-[165px] group-hover:bg-opacity-10 group-hover:blur-xl duration-100 sm:ml-[190px] md:ml-[420px] xl:ml-[430px]"></div>
+                    <!-- <p class="absolute text-[#06021a] opacity-0 text-[20px] font-extrabold ml-[130px] -mt-[100px] group-hover:opacity-100 duration-150 sm:ml-[250px] md:ml-[460px] xl:ml-[490px]">Blurry Gradient</p> -->
+                </div>    
+            </div>
+            <div class="xl:ml-[120px] 2xl:ml-[180px]">
+                <img src="bahlil.jpg" class="absoluteselect-none h-[180px] w-[320px] mx-[45px] mt-[30px] rounded-[10px] sm:ml-[170px] md:ml-[60px] lg:ml-[725px] lg:-mt-[180px] xl:ml-[755px]">
+                <div class="group">
+                    <div class="absolute bg-[#793fff] cursor-pointer bg-opacity-0 h-[150px] w-[280px] mx-[65px] -mt-[165px] group-hover:bg-opacity-10 group-hover:blur-xl duration-100 sm:ml-[190px] md:ml-[75px] lg:ml-[745px] xl:ml-[775px]"></div>
+                    <!-- <p class="absolute text-[#06021a] opacity-0 text-[20px] font-extrabold ml-[130px] -mt-[100px] group-hover:opacity-100 duration-150 sm:ml-[250px] md:ml-[140px] lg:ml-[805px] xl:ml-[840px]">Encode Decode</p> -->
+                </div>
+            </div>
+            <div class="xl:ml-[120px] 2xl:ml-[180px]">
+                <img src="bahlil.jpg" class="absoluteselect-none h-[180px] w-[320px] mx-[45px] mt-[30px] rounded-[10px] sm:ml-[170px] md:ml-[400px] md:-mt-[180px] lg:ml-[728px] lg:mt-[25px] xl:ml-[65px]">
+                <div class="group">
+                    <div class="absolute bg-[#793fff] cursor-pointer bg-opacity-0 h-[150px] w-[280px] mx-[65px] -mt-[165px] group-hover:bg-opacity-10 group-hover:blur-xl duration-100 sm:ml-[190px] md:ml-[420px] lg:ml-[745px] xl:ml-[75px]"></div>
+                    <!-- <p class="absolute text-[#06021a] opacity-0 text-[20px] font-extrabold ml-[110px] -mt-[100px] group-hover:opacity-100 duration-150 sm:ml-[240px] md:ml-[480px] lg:ml-[800px] xl:ml-[120px]">Payment Gateway</p> -->
+                </div>
+            </div>
+            <div class="xl:ml-[120px] 2xl:ml-[180px]">
+                <img src="bahlil.jpg" class="absoluteselect-none h-[180px] w-[320px] mx-[45px] mt-[30px] rounded-[10px] sm:ml-[170px] md:ml-[60px] lg:-mt-[180px] lg:ml-[35px] xl:ml-[410px]">
+                <div class="group">
+                    <div class="absolute bg-[#793fff] cursor-pointer bg-opacity-0 h-[150px] w-[280px] mx-[65px] -mt-[165px] group-hover:bg-opacity-10 group-hover:blur-xl duration-100 sm:ml-[190px] md:ml-[75px] xl:ml-[430px]"></div>
+                    <!-- <p class="absolute text-[#06021a] opacity-0 text-[20px] font-extrabold ml-[160px] -mt-[100px] group-hover:opacity-100 duration-150 sm:ml-[280px] md:ml-[160px] xl:ml-[520px]">Text Tools</p> -->
+                </div>
+            </div>
+            <div class="xl:ml-[120px] 2xl:ml-[180px]">
+                <img src="bahlil.jpg" class="absoluteselect-none h-[180px] w-[320px] mx-[45px] mt-[30px] rounded-[10px] sm:ml-[170px] md:ml-[400px] md:-mt-[180px] lg:-mt-[180px] lg:ml-[380px] xl:ml-[755px]">
+                <div class="group">
+                    <div class="absolute bg-[#793fff] cursor-pointer bg-opacity-0 h-[150px] w-[280px] mx-[65px] -mt-[165px] group-hover:bg-opacity-10 group-hover:blur-xl duration-100 sm:ml-[190px] md:ml-[420px] xl:ml-[785px]"></div>
+                    <!-- <p class="absolute text-[#06021a] opacity-0 text-[20px] font-extrabold ml-[130px] -mt-[100px] group-hover:opacity-100 duration-150 sm:ml-[260px] md:ml-[470px] xl:ml-[840px]">Word Counter</p> -->
+                </div>
+            </div>
+        </div>
+    </section>
+    </body>
+</html>
